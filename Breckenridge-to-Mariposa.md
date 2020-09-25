@@ -10,3 +10,6 @@ LEG 3， Olancha Strip Airport to Manzanar Airport:
 LEG 4, Manzanar Airport to Madame Airport:
 ![](https://raw.githubusercontent.com/ConanV/MFS2020/master/Manzanar%20Airport%20to%20Madame%20Airport%20-LEG4.png)
 
+
+（如果不能查看图片的话，请翻墙）
+
